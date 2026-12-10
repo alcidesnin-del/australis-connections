@@ -1,0 +1,155 @@
+// =====================================================================
+// PROYECTO: Zorro Chilote (Darwin's Fox) — Santiago + Chiloé
+// Para crear un proyecto nuevo, copia _plantilla.js (no este archivo),
+// complétalo y agrégalo a la lista en src/projects/index.js.
+// Las fotos van en /public/projects/<slug>/
+// =====================================================================
+
+const zorroChilote = {
+  slug: "zorro-chilote",          // dirección: australisconnections.com/projects/zorro-chilote
+  published: true,                // false = el proyecto no aparece en el sitio
+  icon: "fox",
+  heroImage: "/projects/zorro-chilote/zorro-dietze.jpg",
+  cardImage: "/projects/zorro-chilote/zorro-dietze.jpg",
+  gallery: [
+    "/projects/zorro-chilote/santiago.jpg",
+    "/projects/zorro-chilote/zorro-tepuhueico.jpg",
+    "/projects/zorro-chilote/bosque-chiloe.jpg",
+    "/projects/zorro-chilote/chepu.jpg",
+    "/projects/zorro-chilote/pudu.jpg",
+    "/projects/zorro-chilote/guina.jpg",
+  ],
+  credits: {
+    "/projects/zorro-chilote/santiago.jpg": "Santiago and the Andes. Pablo García Saldaña, CC0",
+    "/projects/zorro-chilote/zorro-dietze.jpg": "Darwin's fox. Frank Dietze (iNaturalist), CC BY",
+    "/projects/zorro-chilote/zorro-tepuhueico.jpg": "Zorro de Darwin. Parque Tepuhueico, CC BY-SA 4.0",
+    "/projects/zorro-chilote/bosque-chiloe.jpg": "Chiloé forest. Jason Hollinger, CC BY 2.0",
+    "/projects/zorro-chilote/chepu.jpg": "Chepu river mouth. Lin linao, CC BY-SA 3.0",
+    "/projects/zorro-chilote/pudu.jpg": "Southern pudu, Chiloé. Charles J. Sharp, CC BY-SA 4.0",
+    "/projects/zorro-chilote/guina.jpg": "Melanistic güiña. Manuel Alejandro Henríquez / Diariodelguardaparque, CC BY 4.0",
+  },
+
+  en: {
+    title: "Darwin's Fox",
+    scientificName: "Lycalopex fulvipes",
+    status: "Flagship program · Active collaboration",
+    tagline: "From Santiago to the old-growth rainforest of Chiloé, alongside the people who study one of the world's rarest canids.",
+    region: "Santiago and Chiloé",
+    duration: "7 days / 6 nights",
+    facts: [
+      { label: "Duration", value: "7 days / 6 nights" },
+      { label: "Where", value: "Santiago and Chiloé Island" },
+      { label: "Group size", value: "4 to 12 participants" },
+      { label: "Starts and ends", value: "Santiago International Airport (SCL)" },
+      { label: "Ideal for", value: "Biologists, ecologists, conservation and faculty-led groups" },
+      { label: "Price", value: "On request, by group size" },
+    ],
+    aboutTitle: "The research",
+    about: [
+      "Darwin's fox (Lycalopex fulvipes) lives only in southern Chile, mostly on Chiloé Island, and has been listed as Endangered in Chile since 2006. Domestic and feral dogs, disease and forest loss are its main threats, and in 2025 Chile's Ministry of the Environment made the RECOGE recovery plan for the species official.",
+      "This program is built with researchers from the Darwin's Fox monitoring work on Chiloé, including Darío Moreira. Visitors see how the species is studied in the field: camera traps, forest surveys and the conservation work around it, guided by the team itself.",
+      "Australis Connections designs and runs the visit. The research team sets what is shown and under what conditions; we never interfere with the research.",
+    ],
+    hostsTitle: "Where the program takes place",
+    hosts: [
+      { name: "Parque Ahuenco", desc: "Private conservation area of old-growth temperate rainforest on Chiloé's Pacific coast, reached by boat and on foot from Chepu. Base for the fieldwork." },
+      { name: "Centro Chiloé Silvestre", desc: "Wildlife rehabilitation centre in Nal Bajo, near Ancud, working with threatened native fauna." },
+    ],
+    itineraryTitle: "Itinerary",
+    itinerary: [
+      { day: "Day 1", title: "Welcome to Santiago", text: "Arrival at Santiago International Airport and transfer to a 4-star hotel. In the afternoon, a 4-hour guided city tour of Santiago's main landmarks." },
+      { day: "Day 2", title: "Wine country", text: "Half-day visit to a winery in the Santiago area (Concha y Toro or similar). Free afternoon, or an activity agreed with the group." },
+      { day: "Day 3", title: "Fly to Chiloé and into the park", text: "Transfer to the airport and flight to Chiloé. Welcome at Mocopulli Airport and introduction to the operations and biodiversity guides. Lunch at Los Senderos de Chepu while the natural history of Chiloé begins. Boat crossing and walk into Parque Ahuenco, tour and talks on threatened species. Fireside dinner and expedition briefing." },
+      { day: "Day 4", title: "In search of Darwin's fox", text: "Early breakfast, then a scientific walk into the centuries-old forest in search of Darwin's fox. Other species such as the pudú and the güiña may be seen along the way. Field lunch box. Fireside dinner and free time." },
+      { day: "Day 5", title: "Camera traps and results", text: "Back into the humid temperate rainforest along narrow trails to check camera traps with the team. In the afternoon, review of the camera-trap records, a photo exhibition on the biodiversity research, conclusions and testimonies. Traditional asado al palo." },
+      { day: "Day 6", title: "Curanto and wildlife rehabilitation", text: "Walk and boat back to Chepu. Traditional Chilote curanto for lunch. Afternoon specialist-guided visit and talks at Centro Chiloé Silvestre on the conservation of threatened species and native fauna in rehabilitation. Night in Nal Bajo." },
+      { day: "Day 7", title: "Back to Santiago", text: "Breakfast, farewell to the research team and closing of the expedition log. Transfer to Mocopulli Airport and flight to Santiago, connecting with your international flight." },
+    ],
+    includedTitle: "Included",
+    included: [
+      "2 nights in a 4-star hotel in Santiago",
+      "4 nights in cabins in Chiloé (3 at Parque Ahuenco, 1 in Nal Bajo)",
+      "Round-trip domestic flight Santiago – Chiloé",
+      "Santiago city tour and half-day winery visit",
+      "Meals as listed in the itinerary, including curanto and asado al palo",
+      "Scientific coordinator guide and local expert co-guide for the 5 days in Chiloé",
+      "Field equipment: camera traps, hand lenses, telemetry",
+      "All airport and ground transfers, and the boat service in Chepu",
+      "Entrance to Parque Ahuenco and Centro Chiloé Silvestre",
+    ],
+    optionalTitle: "Optional",
+    optional: [
+      "Chiloé-only version (5 days / 4 nights), starting and ending at Mocopulli Airport",
+      "Extra nights in Santiago before or after the program",
+    ],
+    notIncludedTitle: "Not included",
+    notIncluded: ["International flights", "Travel insurance", "Personal expenses"],
+    note: "Wildlife sightings depend on nature and cannot be guaranteed. Field activities follow the research team's protocols and the conditions of each site.",
+    galleryTitle: "Santiago & Chiloé",
+    cta: "Request this program",
+    ctaText: "Tell us about your group and dates, and we will send you a detailed quote.",
+  },
+
+  es: {
+    title: "Zorro Chilote",
+    scientificName: "Lycalopex fulvipes",
+    status: "Programa insignia · Colaboración vigente",
+    tagline: "De Santiago al bosque milenario de Chiloé, junto a quienes estudian uno de los cánidos más escasos del mundo.",
+    region: "Santiago y Chiloé",
+    duration: "7 días / 6 noches",
+    facts: [
+      { label: "Duración", value: "7 días / 6 noches" },
+      { label: "Dónde", value: "Santiago e Isla de Chiloé" },
+      { label: "Tamaño del grupo", value: "4 a 12 participantes" },
+      { label: "Inicio y término", value: "Aeropuerto Internacional de Santiago (SCL)" },
+      { label: "Ideal para", value: "Biólogos, ecólogos, conservación y grupos académicos" },
+      { label: "Precio", value: "A consultar, según tamaño del grupo" },
+    ],
+    aboutTitle: "La investigación",
+    about: [
+      "El zorro chilote o zorro de Darwin (Lycalopex fulvipes) vive solo en el sur de Chile, sobre todo en la Isla de Chiloé, y está clasificado En Peligro en Chile desde 2006. Los perros domésticos y asilvestrados, las enfermedades y la pérdida de bosque son sus principales amenazas, y en 2025 el Ministerio del Medio Ambiente oficializó el plan RECOGE para su recuperación.",
+      "Este programa se construye con investigadores del monitoreo del zorro de Darwin en Chiloé, entre ellos Darío Moreira. Los visitantes ven cómo se estudia la especie en terreno: cámaras trampa, recorridos por el bosque y el trabajo de conservación que la rodea, de la mano del propio equipo.",
+      "Australis Connections diseña y opera la visita. El equipo de investigación define qué se muestra y en qué condiciones; nunca intervenimos en la investigación.",
+    ],
+    hostsTitle: "Dónde se realiza",
+    hosts: [
+      { name: "Parque Ahuenco", desc: "Área de conservación privada de bosque templado lluvioso antiguo en la costa pacífica de Chiloé, a la que se llega en bote y a pie desde Chepu. Base del trabajo en terreno." },
+      { name: "Centro Chiloé Silvestre", desc: "Centro de rehabilitación de fauna silvestre en Nal Bajo, cerca de Ancud, dedicado a especies nativas amenazadas." },
+    ],
+    itineraryTitle: "Itinerario",
+    itinerary: [
+      { day: "Día 1", title: "Bienvenida a Santiago", text: "Llegada al Aeropuerto Internacional de Santiago y traslado a hotel 4 estrellas. En la tarde, city tour guiado de 4 horas por los principales puntos de la ciudad." },
+      { day: "Día 2", title: "Valle del vino", text: "Visita de medio día a una viña de la zona de Santiago (Concha y Toro o similar). Tarde libre o actividad a convenir con el grupo." },
+      { day: "Día 3", title: "Vuelo a Chiloé e ingreso al parque", text: "Traslado al aeropuerto y vuelo a Chiloé. Recepción en el aeropuerto de Mocopulli y presentación de los guías operativos y de biodiversidad. Almuerzo en Los Senderos de Chepu, donde comienza el relato de la historia natural de Chiloé. Traslado en bote y caminata a Parque Ahuenco, recorrido y charlas sobre especies amenazadas. Cena en fogón y charla preparatoria de la expedición." },
+      { day: "Día 4", title: "En busca del zorro de Darwin", text: "Desayuno temprano y caminata científica al bosque centenario en busca del zorro de Darwin. En el camino es posible ver otras especies, como el pudú y la güiña. Almuerzo en terreno (lunch box). Cena en fogón y descanso." },
+      { day: "Día 5", title: "Cámaras trampa y resultados", text: "Volvemos al bosque húmedo templado por senderos estrechos para revisar las cámaras trampa junto al equipo. En la tarde, revisión de los registros, exposición fotográfica de la investigación sobre biodiversidad, conclusiones y testimonios. Asado al palo." },
+      { day: "Día 6", title: "Curanto y rehabilitación de fauna", text: "Caminata y bote de regreso a Chepu. Almuerzo de curanto tradicional. En la tarde, recorrido con guía especializado y charlas en el Centro Chiloé Silvestre sobre conservación de especies amenazadas y fauna nativa en rehabilitación. Noche en Nal Bajo." },
+      { day: "Día 7", title: "Regreso a Santiago", text: "Desayuno, despedida del equipo de investigadores y cierre de la bitácora de viaje. Traslado al aeropuerto de Mocopulli y vuelo a Santiago, en conexión con tu vuelo internacional." },
+    ],
+    includedTitle: "Incluye",
+    included: [
+      "2 noches en hotel 4 estrellas en Santiago",
+      "4 noches en cabañas en Chiloé (3 en Parque Ahuenco, 1 en Nal Bajo)",
+      "Vuelo nacional ida y vuelta Santiago – Chiloé",
+      "City tour en Santiago y visita de medio día a una viña",
+      "Comidas según itinerario, incluidos curanto y asado al palo",
+      "Guía científico coordinador y co-guía experto local durante los 5 días en Chiloé",
+      "Equipamiento de terreno: cámaras trampa, lupas, telemetría",
+      "Todos los traslados de aeropuerto y terrestres, y el servicio de bote en Chepu",
+      "Entrada a Parque Ahuenco y al Centro Chiloé Silvestre",
+    ],
+    optionalTitle: "Opcional",
+    optional: [
+      "Versión solo Chiloé (5 días / 4 noches), con inicio y término en el aeropuerto de Mocopulli",
+      "Noches adicionales en Santiago antes o después del programa",
+    ],
+    notIncludedTitle: "No incluye",
+    notIncluded: ["Vuelos internacionales", "Seguro de viaje", "Gastos personales"],
+    note: "El avistamiento de fauna depende de la naturaleza y no puede garantizarse. Las actividades en terreno siguen los protocolos del equipo de investigación y las condiciones de cada sitio.",
+    galleryTitle: "Santiago y Chiloé",
+    cta: "Solicitar este programa",
+    ctaText: "Cuéntanos sobre tu grupo y tus fechas, y te enviamos una cotización detallada.",
+  },
+};
+
+export default zorroChilote;
